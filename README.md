@@ -64,14 +64,6 @@ Visual representation of contribution by products such as:
 - Monthly trends help identify peak sales periods.
 
 
-
-##  Files Included
-- `Sales_Raw_Data_Practice.xlsx` → Raw dataset
-- `project1 completed.xlsx` → Final dashboard file
-- `project1.png` → Dashboard preview image
-
-
-
 ## Skills Demonstrated
 - Excel Dashboard Development
 - Data Visualization
@@ -86,6 +78,6 @@ Visual representation of contribution by products such as:
 
 
 
-##About Me
+## About Me
 Aspiring Data Analyst passionate about transforming raw data into meaningful insights using Excel, SQL, Power BI, and visualization tools.
 
