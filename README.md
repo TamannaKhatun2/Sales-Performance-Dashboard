@@ -74,7 +74,8 @@ Visual representation of contribution by products such as:
 
 
 ## Dashboard Preview
-(Add your dashboard screenshot here)
+<img width="926" height="716" alt="Dashboard_Image" src="https://github.com/user-attachments/assets/7e5e7f8f-b03a-4348-bb00-f9ccf7d50e7e" />
+
 
 
 
